@@ -1,0 +1,120 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // Earthy, natural palette
+        stone: {
+          50: '#FAFAF9',
+          100: '#F5F5F4',
+          200: '#E7E5E4',
+          300: '#D6D3D1',
+          400: '#A8A29E',
+          500: '#78716C',
+          600: '#57534E',
+          700: '#44403C',
+          800: '#292524',
+          900: '#1C1917',
+          950: '#0C0A09',
+        },
+        sage: {
+          50: '#F6F7F4',
+          100: '#E8EBE2',
+          200: '#D4DAC6',
+          300: '#B5C09E',
+          400: '#95A67A',
+          500: '#788B5C',
+          600: '#5E6E48',
+          700: '#4A573A',
+          800: '#3D4731',
+          900: '#343D2B',
+        },
+        forest: {
+          50: '#F3F6F4',
+          100: '#E2EAE4',
+          200: '#C5D5CA',
+          300: '#9BB8A4',
+          400: '#6E9579',
+          500: '#4D7759',
+          600: '#3B5F46',
+          700: '#314D3A',
+          800: '#2A3F31',
+          900: '#243529',
+        },
+        warm: {
+          50: '#FDF8F3',
+          100: '#FAF0E4',
+          200: '#F5DFC6',
+          300: '#EEC9A0',
+          400: '#E5AD75',
+          500: '#DC9555',
+          600: '#CE7A3E',
+          700: '#AB6034',
+          800: '#8A4E30',
+          900: '#71422A',
+        },
+        water: {
+          50: '#F4F9F9',
+          100: '#DCF0EF',
+          200: '#BCE1E0',
+          300: '#8DCBCB',
+          400: '#58AEAE',
+          500: '#3D9393',
+          600: '#33787A',
+          700: '#2E6264',
+          800: '#2B5153',
+          900: '#284446',
+        },
+      },
+      fontFamily: {
+        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['5rem', { lineHeight: '1', letterSpacing: '-0.02em' }],
+        'display-lg': ['4rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        'display': ['3rem', { lineHeight: '1.1', letterSpacing: '-0.01em' }],
+        'display-sm': ['2.25rem', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
+      },
+      boxShadow: {
+        'soft': '0 2px 20px rgba(0, 0, 0, 0.04)',
+        'soft-lg': '0 10px 40px rgba(0, 0, 0, 0.06)',
+        'soft-xl': '0 25px 60px rgba(0, 0, 0, 0.08)',
+        'inner-soft': 'inset 0 2px 10px rgba(0, 0, 0, 0.03)',
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'gradient-nature': 'linear-gradient(180deg, rgba(116, 137, 101, 0.05) 0%, rgba(255, 255, 255, 0) 100%)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.8s ease-out forwards',
+        'slide-up': 'slideUp 0.8s ease-out forwards',
+        'float': 'float 6s ease-in-out infinite',
+        'steam': 'steam 4s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { opacity: '0', transform: 'translateY(30px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        steam: {
+          '0%, 100%': { opacity: '0.3', transform: 'translateY(0) scale(1)' },
+          '50%': { opacity: '0.6', transform: 'translateY(-20px) scale(1.1)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+}
